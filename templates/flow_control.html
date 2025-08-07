@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+{% for i, j in new.items() %}
+<h2>{{ (j["tamil"] + j["english"] + j["maths"] + j["science"] + j["social"]) / 5  }}</h2>
+<!-- {%if Average>=90 %} 
+<h3>GRADE A</h3>
+{%elif Average>=80 %}
+<h3>GRADE B</h3>
+{%elif Average>=70 %}
+ <h3>GRADE c</h3>
+ {%else %}
+ <h3>GRADE D</h3> -->
+ <!-- {% endif %} -->
+ <h1>{% endfor %}</h1>
+    
+</body>
+</html>

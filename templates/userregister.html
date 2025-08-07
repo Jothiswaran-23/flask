@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REGISTER PAGE</title>
+<style>
+    .registerpage{
+         width: 350px;
+      margin: 100px auto;
+      padding: 30px;
+      background-color: skyblue;
+      border-radius: 10px;
+    }
+</style>
+</head>
+<body>
+    
+        <h1>register</h1>
+    
+    <form action="/userlogin" method="POST">
+    <fieldset><legend>Userregisterpage</legend>
+    <div class="registerpage">
+    <label for="username">username:</label><br>
+    <input type="text" name="username" value="John"><br><br>
+    <label for="gender">gender</label><br>
+    <input type="radio" value="male" name="aa">Male
+    <input type="radio" value="female" name="aa">Female<br><br>
+    <label for="email">Email ID:</label><br>
+    <input type="email" name="email" ><br><br>
+
+    <label for="pass">Password:</label><br>
+    <input type="password" name="pass" id="psw"><br><br>
+
+    <label for="c_psw">Confirm Password:</label><br>
+    <input type="password" name="c_psw" id="psw"><br><br>
+
+    <input type="submit" value="register"></div>
+    </fieldset>
+  </form>
+    
+</body>
+</html>
